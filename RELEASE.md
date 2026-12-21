@@ -1,6 +1,6 @@
 <!-- mdlint off(HEADERS_TOO_MANY_H1) -->
 
-# Current Version (Still in Development)
+# Version 1.22.0
 
 ## Major Features and Improvements
 
