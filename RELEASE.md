@@ -4,6 +4,24 @@
 
 ## Major Features and Improvements
 
+*   N/A
+
+## Bug Fixes and Other Changes
+
+*   N/A
+
+## Breaking Changes
+
+*   N/A
+
+## Deprecations
+
+*   N/A
+
+# Version 1.22.0
+
+## Major Features and Improvements
+
 *   Added support for Python 3.14.
 
 ## Bug Fixes and Other Changes
