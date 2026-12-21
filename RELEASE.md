@@ -4,11 +4,22 @@
 
 ## Major Features and Improvements
 
+*   Added support for Python 3.14.
+
 ## Bug Fixes and Other Changes
+
+*   Depends on `tensorflow>=2.22,<2.23`.
+*   Depends on `protobuf>=6.31.1,<8.0.0`.
+*   Depends on `absl-py>=0.9,<3.0.0`.
+*   Depends on `tensorflow-metadata>=1.22.0,<1.23.0` and `tfx-bsl>=1.22.0,<1.23.0`.
 
 ## Breaking Changes
 
+*   N/A
+
 ## Deprecations
+
+*   N/A
 
 # Version 1.21.0
 
